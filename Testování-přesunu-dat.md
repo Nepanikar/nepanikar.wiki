@@ -1,7 +1,7 @@
 1. Stáhnout původní appku - **ne z GooglePlay** ale 1 z těchto **.apk**:
     - [Prázdná appka](https://github.com/cesko-digital/nepanikar/releases/download/dev-0.0.33/nepanikar_v1_testEmpty.apk)
     - [Appka s nějakými přednačtenými daty](https://github.com/cesko-digital/nepanikar/releases/download/dev-0.0.33/nepanikar_v1_testZaznamy.apk)
-2. Poté stáhnout poslední verzi Flutter appky odsud (.apk soubor): https://github.com/cesko-digital/nepanikar/releases
+2. Poté stáhnout poslední verzi Flutter appky odsud (`app-migration-test` .apk soubor): https://github.com/cesko-digital/nepanikar/releases
 
 ### Migration status (P - priority, 1 - highest)
 - Mé záznamy
