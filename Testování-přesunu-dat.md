@@ -1,22 +1,23 @@
-Android - přes Google Play
-1. Stáhnout původní appku na GooglePlay (prvně odejít z bety, pokud je člověk zapojený)
-2. Připojit do closed bety a stáhnout novou verzi
+### Jak a kde testovat?
 
-Android - přes apk
+* **Android - přes Google Play**
+  1. Stáhnout původní appku na GooglePlay (prvně odejít z bety, pokud je člověk zapojený)
+  2. Připojit do closed bety a stáhnout novou verzi
 
-1. Stáhnout původní appku - **ne z GooglePlay** ale 1 z těchto **.apk**:
+* **Android - přes apk**
+  1. Stáhnout původní appku - **ne z GooglePlay** ale 1 z těchto **.apk**:
     - [Prázdná appka](https://github.com/cesko-digital/nepanikar/releases/download/dev-0.0.33/nepanikar_v1_testEmpty.apk)
     - [Appka s nějakými přednačtenými daty](https://github.com/cesko-digital/nepanikar/releases/download/dev-0.0.33/nepanikar_v1_testZaznamy.apk)
-2. Poté stáhnout poslední verzi Flutter appky odsud (`app-migration-test` .apk soubor): https://github.com/cesko-digital/nepanikar/releases
+  2. Poté stáhnout poslední verzi Flutter appky odsud (`app-migration-test` .apk soubor): https://github.com/cesko-digital/nepanikar/releases
 
-iOS - přes TestFlight:
-1. Připojit do TestFlight a stáhnout nejstarší verzi 1.926 (což je původní appka)
-2. Pak stáhnout nejnovější (> 2.0) verzi na TestFlight
+* **iOS - přes TestFlight:**
+  1. Připojit do TestFlight a stáhnout nejstarší verzi 1.926 (což je původní appka)
+  2. Pak stáhnout nejnovější (> 2.0) verzi na TestFlight
 
-iOS - pro devs:
-1. Stáhnout původní appku:
+* **iOS - pro devs:**
+  1. Stáhnout původní appku:
     - [iOS appka](https://github.com/cesko-digital/nepanikar/releases/download/dev-0.0.33/iOS_Mind.app.zip)
-2. Executable uvnitř zipu přetáhnout do iOS Simulátoru. Nad ní pak zkompilovat lokální Flutter appku.
+  2. Executable uvnitř zipu přetáhnout do iOS Simulátoru. Nad ní pak zkompilovat lokální Flutter appku.
 
 ### Migration status - Android (P - priority, 1 - highest)
 - Mé záznamy
