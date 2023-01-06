@@ -1,4 +1,8 @@
-Android
+Android - přes Google Play
+1. Stáhnout původní appku na GooglePlay
+2. Připojit do closed bety a stáhnout novou verzi
+
+Android - přes apk
 
 1. Stáhnout původní appku - **ne z GooglePlay** ale 1 z těchto **.apk**:
     - [Prázdná appka](https://github.com/cesko-digital/nepanikar/releases/download/dev-0.0.33/nepanikar_v1_testEmpty.apk)
