@@ -1,5 +1,5 @@
 Android - přes Google Play
-1. Stáhnout původní appku na GooglePlay
+1. Stáhnout původní appku na GooglePlay (prvně odejít z bety, pokud je člověk zapojený)
 2. Připojit do closed bety a stáhnout novou verzi
 
 Android - přes apk
