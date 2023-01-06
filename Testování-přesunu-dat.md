@@ -9,7 +9,11 @@ Android - přes apk
     - [Appka s nějakými přednačtenými daty](https://github.com/cesko-digital/nepanikar/releases/download/dev-0.0.33/nepanikar_v1_testZaznamy.apk)
 2. Poté stáhnout poslední verzi Flutter appky odsud (`app-migration-test` .apk soubor): https://github.com/cesko-digital/nepanikar/releases
 
-iOS:
+iOS - přes TestFlight:
+1. Připojit do TestFlight a stáhnout nejstarší verzi 1.926 (což je původní appka)
+2. Pak stáhnout nejnovější (> 2.0) verzi na TestFlight
+
+iOS - pro devs:
 1. Stáhnout původní appku:
     - [iOS appka](https://github.com/cesko-digital/nepanikar/releases/download/dev-0.0.33/iOS_Mind.app.zip)
 2. Executable uvnitř zipu přetáhnout do iOS Simulátoru. Nad ní pak zkompilovat lokální Flutter appku.
