@@ -46,25 +46,25 @@ Co nemusí: Poruchy p. potravy, Úzkost
 
 ### Migration status - iOS (P - priority, 1 - highest)
 - Mé záznamy
-  - [ ] Sledování nálady (P1)
-  - [ ] Můj spánek (P1)
-  - [ ] Deník (P2)
-  - [ ] Journal (P2)
-  - [ ] Záznamy jídelníčku (P3)
+  - [x] Sledování nálady (P1)
+  - [x] Můj spánek (P1)
+  - [x] Deník (P2)
+  - [x] Journal (P2)
+  - [x] Záznamy jídelníčku (P3)
 - Myšlenky na sebevraždu
-  - [ ] Záchranný plán (P1)
-  - [ ] Důvody proč ne (P1)
+  - [x] Záchranný plán (P1)
+  - [x] Důvody proč ne (P1)
 - Chci si ublížit
-  - [ ] Co mi pomohlo (P1)
-  - [ ] Záchranný plán (P1)
-  - [ ] Jak dlouho to zvládám (P1)
+  - [x] Co mi pomohlo (P1)
+  - [x] Záchranný plán (P1)
+  - [x] Jak dlouho to zvládám (P1)
 - Deprese
-  - [ ] Plánování aktivit (P3)
-  - [ ] Co mě potěšilo (P1)
-  - [ ] Moje úspěchy (P1)
-- [ ] Poruchy příjmu potravy (P4)
+  - [x] Plánování aktivit (P3)
+  - [x] Co mě potěšilo (P1)
+  - [x] Moje úspěchy (P1)
+- [x] Poruchy příjmu potravy (P4)
 - Kontakty na pomoc
-  - [ ] Moje kontakty (P3)
-  - [ ] Krizová zpráva (P2)
+  - [x] Moje kontakty (P3)
+  - [x] Krizová zpráva (P2)
 
 Co nemusí: Poruchy p. potravy, Úzkost
